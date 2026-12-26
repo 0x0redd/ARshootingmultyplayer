@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b4e170b9be4fcfc4ebd9f771d8dbba74
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Demo/BiomePalette/Biomes/Plains/Terrain/Noise/FbmNoise.asset
+  uploadId: 877532

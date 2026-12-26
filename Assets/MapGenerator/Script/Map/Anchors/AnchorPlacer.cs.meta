@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 8441fcfef7755a846a3ce8873d8c4985
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Script/Map/Anchors/AnchorPlacer.cs
+  uploadId: 877532

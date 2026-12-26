@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 491ab943c5bb28e47bfd2837db29c49e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Demo/BiomePalette/Biomes/DefaultBiome/Terrain/Noise/CellularSampler.asset
+  uploadId: 877532

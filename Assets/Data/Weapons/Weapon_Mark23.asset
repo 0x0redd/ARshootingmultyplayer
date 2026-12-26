@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3c41fedeab85ef45b4454219001b39d, type: 3}
+  m_Name: Weapon_Mark23
+  m_EditorClassIdentifier: 
+  weaponName: Mark 23
+  isAutomatic: 0
+  fireRate: 6
+  damage: 42
+  maxRange: 120
+  hipSpreadDegrees: 0.8
+  adsSpreadDegrees: 0.15
+  magazineSize: 12
+  reloadDuration: 2.666667
+  recoilKickBack: 0.045
+  recoilKickUpDegrees: 4.2
+  recoilReturnSpeed: 14
+  tracerColor: {r: 1, g: 0.85, b: 0.35, a: 1}
+  tracerDuration: 0.055
+  fireSoundPitch: 1.15
+  fireClipOverride: {fileID: 0}
+  reloadClipOverride: {fileID: 0}
+  emptyClipOverride: {fileID: 0}
+  desktopHipPosition: {x: 0.08767831, y: -0.1223582, z: 0.39717007}
+  desktopAdsPosition: {x: -0.0000000037252903, y: -0.07904236, z: 0.39717007}
+  vrGripPositionOffset: {x: 0, y: -0.01, z: 0.04}
+  vrGripRotationOffset: {x: 6, y: 0, z: 0}

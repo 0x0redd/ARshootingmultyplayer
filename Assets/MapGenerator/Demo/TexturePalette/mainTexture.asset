@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c78551f01132964458694060b5b6ca24, type: 3}
+  m_Name: mainTexture
+  m_EditorClassIdentifier: 
+  textures:
+  - terrainLayer: {fileID: 8574412962073106934, guid: f43c53b5b9181924ea780348f7f702bf, type: 2}
+    name: Texture
+    minHeight: 20
+    maxHeight: 10000
+    enabled: 0
+    useSlope: 0
+    minSlope: 0
+    maxSlope: 90
+  - terrainLayer: {fileID: 8574412962073106934, guid: 9b7651e375cd4bd498292c3e9725c565, type: 2}
+    name: Texture
+    minHeight: 10
+    maxHeight: 19
+    enabled: 0
+    useSlope: 0
+    minSlope: 0
+    maxSlope: 90
+  - terrainLayer: {fileID: 8574412962073106934, guid: 5dba8c47b1c8ee745af3efd860b1e51e, type: 2}
+    name: Texture
+    minHeight: 0
+    maxHeight: 9
+    enabled: 0
+    useSlope: 0
+    minSlope: 0
+    maxSlope: 90

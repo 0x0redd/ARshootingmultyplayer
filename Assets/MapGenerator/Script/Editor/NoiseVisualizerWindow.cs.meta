@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: b2c9ce73a3c4f744cbb74e1d1d88b30b
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Script/Editor/NoiseVisualizerWindow.cs
+  uploadId: 877532

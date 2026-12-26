@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 9a89997b9aa9af8488e78cababc4136a
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Script/Map/MeshCore/IMeshTerrainProvider.cs
+  uploadId: 877532

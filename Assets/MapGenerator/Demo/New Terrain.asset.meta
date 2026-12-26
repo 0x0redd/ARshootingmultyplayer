@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b9988ea2cf94be74b94c03c7ddfe3bba
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 15600000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Demo/New Terrain.asset
+  uploadId: 877532

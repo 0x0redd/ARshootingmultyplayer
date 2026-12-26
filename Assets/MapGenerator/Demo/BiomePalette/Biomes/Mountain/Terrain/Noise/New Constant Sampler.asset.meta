@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: c06e37140e07fca4ebe8ea8795e27b41
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Demo/BiomePalette/Biomes/Mountain/Terrain/Noise/New
+    Constant Sampler.asset
+  uploadId: 877532

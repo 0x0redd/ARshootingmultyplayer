@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 071f16c2d8531784da0e49922b4991eb
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426166
+  packageName: "Dead Bodies Sitting & Lying Poses \u2013 Mocap Pack"
+  packageVersion: 1.0
+  assetPath: Assets/Dead_Bodies_Poses_nikoff/AnimatorControllers/DeadBody_Pose_Sit_07_Controller.controller
+  uploadId: 1047698

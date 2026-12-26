@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c78551f01132964458694060b5b6ca24, type: 3}
+  m_Name: DefaultBiomeTexture
+  m_EditorClassIdentifier: 
+  textures:
+  - terrainLayer: {fileID: 8574412962073106934, guid: 43cba539b2ab79f4da427c81b676e871, type: 2}
+    name: Texture
+    minHeight: 0
+    maxHeight: 10000
+    enabled: 1
+    useSlope: 0
+    minSlope: 0
+    maxSlope: 90

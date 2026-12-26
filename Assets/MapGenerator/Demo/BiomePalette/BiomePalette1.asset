@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4dd7ff501b1b4af439b0754f4803a8a3, type: 3}
+  m_Name: BiomePalette1
+  m_EditorClassIdentifier: 
+  biomes:
+  - name: BaseMountain
+    debugColor: {r: 0.46226418, g: 0.28353024, b: 0.18970276, a: 0}
+    terrainPalette: {fileID: 11400000, guid: e77f5507ec243984eb3ef4e148b5dde8, type: 2}
+    texturesPalette: {fileID: 11400000, guid: 688a5a527d2f2c04db6b60b751d4b0f2, type: 2}
+    detailsPalette: {fileID: 0}
+    objectPalettes:
+    - {fileID: 11400000, guid: 2815d00de1aeee0488b88db8a1d87d50, type: 2}
+    rule: {fileID: 11400000, guid: 488494ab581c63a4fa6757da34e29dbe, type: 2}
+    priority: 0
+  - name: Plain
+    debugColor: {r: 0.058823526, g: 0.8392157, b: 0.20288531, a: 0}
+    terrainPalette: {fileID: 11400000, guid: 1b28678b88084fb4ba87fa25548ed649, type: 2}
+    texturesPalette: {fileID: 11400000, guid: 7aa4f061ef4759a498b58371cbe89198, type: 2}
+    detailsPalette: {fileID: 11400000, guid: bc6f40ea5652cc64880065194b831213, type: 2}
+    objectPalettes:
+    - {fileID: 11400000, guid: 6bf4a7f206e6e524dbcc0fa4e75e031a, type: 2}
+    rule: {fileID: 11400000, guid: 0f101b68bf2e8e34b87ce364ec77be3b, type: 2}
+    priority: 0
+  defaultBiome:
+    name: DefaultBiome
+    debugColor: {r: 0.8784314, g: 0.06274507, b: 0.7451267, a: 1}
+    terrainPalette: {fileID: 11400000, guid: f72d2512c3d0f7c4885cbe1cea42a019, type: 2}
+    texturesPalette: {fileID: 11400000, guid: bed53552be34f5c47954560a0743931f, type: 2}
+    detailsPalette: {fileID: 11400000, guid: 98781e2a88b4f3b4e8857378837a91e0, type: 2}
+    objectPalettes:
+    - {fileID: 11400000, guid: 2cdee041d84d9714983bf6c7e67130bf, type: 2}
+    rule: {fileID: 0}
+    priority: 100

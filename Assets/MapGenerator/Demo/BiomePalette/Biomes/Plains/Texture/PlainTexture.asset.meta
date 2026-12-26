@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7aa4f061ef4759a498b58371cbe89198
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Demo/BiomePalette/Biomes/Plains/Texture/PlainTexture.asset
+  uploadId: 877532

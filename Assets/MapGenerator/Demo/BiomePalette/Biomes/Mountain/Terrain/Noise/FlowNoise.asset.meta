@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c50b6b57fd41aab48842d16bc835b13d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Demo/BiomePalette/Biomes/Mountain/Terrain/Noise/FlowNoise.asset
+  uploadId: 877532

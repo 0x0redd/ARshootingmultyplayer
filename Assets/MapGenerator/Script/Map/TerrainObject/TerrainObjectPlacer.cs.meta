@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 94ea426184631d44a81709af3ffbc37a
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Script/Map/TerrainObject/TerrainObjectPlacer.cs
+  uploadId: 877532

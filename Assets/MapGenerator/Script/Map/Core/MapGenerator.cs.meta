@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 4211709ac4454d04ebf0b4f85b6cc8d9
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Script/Map/Core/MapGenerator.cs
+  uploadId: 877532

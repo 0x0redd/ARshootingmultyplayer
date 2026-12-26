@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: dab3350f7c0c78d4da7cbf07ba3853cf
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Script/Map/Noise/Samplers/BillowyNoiseSampler.cs
+  uploadId: 877532

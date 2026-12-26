@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 60ced5b20920b274a8ec7365db665105
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Script/Map/Noise/Samplers/CompositeNoiseSampler.cs
+  uploadId: 877532

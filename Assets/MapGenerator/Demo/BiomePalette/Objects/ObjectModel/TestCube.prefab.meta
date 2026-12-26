@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5524c48c819ab6a41aa6fd7bc5637b4c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Demo/BiomePalette/Objects/ObjectModel/TestCube.prefab
+  uploadId: 877532

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: cc43a70ae44032b4082897b98ea38382
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Demo/MeshDemo/NewSurfaceShader.shader
+  uploadId: 877532

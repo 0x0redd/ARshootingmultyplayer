@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 488494ab581c63a4fa6757da34e29dbe
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Demo/BiomePalette/Biomes/Mountain/Rules/NoiseRule.asset
+  uploadId: 877532

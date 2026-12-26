@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60ced5b20920b274a8ec7365db665105, type: 3}
+  m_Name: CompositeNoise
+  m_EditorClassIdentifier: 
+  frequency: 1
+  noiseLayers:
+  - noiseSampler: {fileID: 11400000, guid: 0eb930adcb07ae94ead5005a271b591c, type: 2}
+    weight: 1
+    blendMode: 0
+    offset: 0
+    scale: 1
+  - noiseSampler: {fileID: 11400000, guid: 6b38b8be7b9da0e4981d2ef93fee7c3d, type: 2}
+    weight: 2
+    blendMode: 7
+    offset: 0
+    scale: 1
+  globalScale: 1.5
+  globalOffset: 0

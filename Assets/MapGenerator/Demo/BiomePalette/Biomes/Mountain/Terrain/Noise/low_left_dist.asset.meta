@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 358191781e1c17c4797103b0e3569bbb
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Demo/BiomePalette/Biomes/Mountain/Terrain/Noise/low_left_dist.asset
+  uploadId: 877532

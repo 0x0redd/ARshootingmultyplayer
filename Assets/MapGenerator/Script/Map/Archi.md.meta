@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: da93b9122ab835c4fa85c2178d021d47
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Script/Map/Archi.md
+  uploadId: 877532

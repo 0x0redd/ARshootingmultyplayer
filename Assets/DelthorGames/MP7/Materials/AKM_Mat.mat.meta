@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 53d359f84e777274689337fa31f6c84b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 180663
+  packageName: FPS Weapon - AKM
+  packageVersion: 1.0
+  assetPath: Assets/DelthorGames/MP7/Materials/AKM_Mat.mat
+  uploadId: 394365

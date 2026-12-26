@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f27ae8927343fe4d99dcdd1eeb23b9d, type: 3}
+  m_Name: SwissTurbulence
+  m_EditorClassIdentifier: 
+  frequency: 1
+  baseNoise: {fileID: 11400000, guid: 2a6575174e4bdd14a9afb294f12aaf52, type: 2}
+  octaves: 5
+  lacunarity: 2.89
+  persistence: 0.634
+  warp: 0.161

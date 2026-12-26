@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: ad87613501e8bd8438f7898aa7729745
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Script/Map/Biomes/BiomeEvaluator.cs
+  uploadId: 877532

@@ -1,0 +1,14 @@
+{
+    "name": "Benoitlagrange.MapGeneratorFramework",
+    "rootNamespace": "Benoitlagrange.MapGeneratorFramework",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

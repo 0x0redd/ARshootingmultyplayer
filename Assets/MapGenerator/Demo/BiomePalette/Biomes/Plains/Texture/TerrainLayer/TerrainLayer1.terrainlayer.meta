@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 919332d64a2cb9843ba48c6c73e25317
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 8574412962073106934
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/Demo/BiomePalette/Biomes/Plains/Texture/TerrainLayer/TerrainLayer1.terrainlayer
+  uploadId: 877532

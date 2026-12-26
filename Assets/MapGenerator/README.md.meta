@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 657a52654e235ec4fbda68b158f82c75
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322155
+  packageName: Map Generator Framework
+  packageVersion: 1.3.1
+  assetPath: Assets/MapGenerator/README.md
+  uploadId: 877532
